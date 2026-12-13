@@ -1,0 +1,7 @@
+numpy
+polars
+pyarrow
+scikit-learn
+torch
+tqdm
+ipykernel
